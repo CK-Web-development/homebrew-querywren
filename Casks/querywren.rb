@@ -1,6 +1,6 @@
 cask "querywren" do
-  version "1.3.0"
-  sha256 "077b2179b3e7e562d979ed2be9e73ac445dd924fdb61d0da9da106bb1297ec71"
+  version "1.4.0"
+  sha256 "ef8bc6b177df5d998b337aaabd05edbdea638b8e75bbb9f334b6af0caa1cf35f"
 
   url "https://querywren.nl/download/#{version}/Querywren.dmg"
   name "Querywren"
